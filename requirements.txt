@@ -22,4 +22,4 @@ smart-open==1.8.4
 soupsieve==2.9
 urllib3==2.8.0
 soupsieve==4.0
-urllib3==2.7.0
+urllib3==2.8.0
